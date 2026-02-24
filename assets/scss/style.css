@@ -1,0 +1,444 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+#header .logo {
+  width: 15%;
+}
+#header .logo a {
+  color: orange;
+  font-size: 25px;
+  font-family: "Raleway";
+  font-weight: 700;
+}
+#header ul {
+  width: 70%;
+  margin: 0;
+  padding: 0;
+}
+#header ul li:first-child a::before {
+  content: "";
+  position: absolute;
+  width: 70%;
+  height: 2px;
+  bottom: 15px;
+  left: 12px;
+  background-color: orange;
+}
+#header ul li a {
+  padding: 24px 15px;
+  display: inline-block;
+  color: black;
+  position: relative;
+  transition: 0.5s;
+}
+#header ul li a:hover {
+  color: orange;
+}
+#header .nav-right {
+  width: 15%;
+}
+#header .nav-right a {
+  background-color: orange;
+  padding: 10px 20px;
+  border-radius: 8mm;
+  color: white;
+  transition: 0.5s;
+}
+#header .nav-right a:hover {
+  background-color: rgb(177, 122, 18);
+}
+#header .nav-ico {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  #header {
+    position: relative;
+    background-color: aqua;
+    padding: 25px 0;
+  }
+  #header .boxes {
+    justify-content: space-between;
+  }
+  #header .boxes .logo {
+    width: 55%;
+  }
+  #header .boxes .logo a {
+    font-size: 30px;
+  }
+  #header .boxes .nav-right {
+    width: 40%;
+  }
+  #header .boxes .nav-right a {
+    font-size: 20px;
+    padding: 8px;
+  }
+  #header .boxes ul {
+    position: absolute;
+    top: 100%;
+    flex-direction: column;
+    background-color: aqua;
+    left: -110%;
+    width: 100%;
+  }
+  #header .boxes ul.active {
+    left: 0;
+  }
+  #header .boxes ul li a {
+    padding: 15px;
+    display: block;
+  }
+  #header .boxes ul li a::before {
+    width: 100%;
+    bottom: 0;
+  }
+  #header .boxes .nav-ico {
+    display: block;
+    width: 5%;
+    font-size: 20px;
+    cursor: pointer;
+  }
+}
+#sectionOne {
+  padding-left: 10%;
+  color: white;
+  height: 92vh;
+  background-image: url(/assets/image/Restaurant.jpeg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#sectionOne .write {
+  padding-top: 15%;
+  width: 36%;
+}
+#sectionOne .write h2 {
+  width: 110%;
+  font-size: 36px;
+  font-family: "Raleway";
+  font-weight: 600;
+}
+#sectionOne .first-button {
+  font-size: 20px;
+  margin-top: 10%;
+  border: 2px;
+  animation: myMiri 1s infinite;
+}
+#sectionOne .first-button :first-child {
+  background-color: orange;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 25px;
+  transition: 0.5s;
+}
+#sectionOne .first-button :first-child:hover {
+  background-color: rgba(219, 114, 9, 0.866);
+}
+#sectionOne .first-button :last-child {
+  border: 2px solid white;
+  padding: 8px 15px;
+  border-radius: 25px;
+  color: white;
+  margin-left: 3%;
+  transition: 0.5s;
+}
+#sectionOne .first-button :last-child:hover {
+  background-color: white;
+  color: orange;
+}
+#sectionOne .ico i {
+  margin-top: 30%;
+  color: orange;
+  background-color: white;
+  padding: 25px 35px;
+  border-radius: 60%;
+}
+#sectionOne .ico-2 i {
+  background-color: orange;
+  color: white;
+  border-radius: 60%;
+  padding: 25px 35px;
+}
+
+@keyframes myMiri {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+#sectionTwo {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  flex-direction: column;
+}
+#sectionTwo .img-box {
+  padding: 35px 15px;
+  margin: 45px 55px;
+}
+#sectionTwo .img-box img {
+  width: 40%;
+  font-size: 40%;
+  border-radius: 30px;
+}
+#sectionTwo .write-box {
+  width: 36%;
+  font-size: 100%;
+  margin-right: 20%;
+  position: relative;
+  position: absolute;
+  margin-top: 6%;
+}
+#sectionTwo .write-box h6 {
+  width: 17%;
+  background-color: #FDF4EC;
+  border-radius: 20px;
+  padding: 5px;
+  color: #BC7326;
+}
+#sectionTwo .write-box h2 {
+  font-family: Raleway;
+  font-weight: 600;
+}
+#sectionTwo .write-box h2 span {
+  color: orange;
+}
+#sectionTwo .box-ico {
+  display: flex;
+  flex-wrap: wrap-reverse;
+}
+#sectionTwo .nav-ico {
+  margin-right: 10%;
+}
+#sectionTwo .nav-ico i {
+  font-size: 24px;
+  background-color: orange;
+  border-radius: 25px;
+  padding: 5px 3px 5px 2px;
+  margin: 2px 5px 5px;
+}
+
+#sectionThree {
+  margin-top: 150px;
+}
+#sectionThree .write {
+  width: 42%;
+  text-align: center;
+  margin-left: 30%;
+}
+#sectionThree .write h6 {
+  background-color: #FDF4EC;
+  color: #8D5826;
+  border-radius: 20px;
+  margin: 0 220px 0 220px;
+}
+#sectionThree .write h2 {
+  font-family: "Raleway";
+  font-weight: 600;
+}
+#sectionThree .write h2 span {
+  color: orange;
+}
+#sectionThree .boxes {
+  display: flex;
+}
+#sectionThree .box {
+  border: 2px solid gray;
+  text-align: center;
+  margin-left: 5%;
+  padding: 20px 0 20px 0;
+}
+#sectionThree .box img {
+  width: 70%;
+  margin: 0 50px 0 80px;
+  padding: 10px 30px 10px;
+  border-radius: 10%;
+}
+#sectionThree .box h4 span {
+  color: orange;
+}
+#sectionThree .box p {
+  width: 70%;
+  margin-left: 15%;
+}
+#sectionThree .box h6 {
+  color: orange;
+}
+
+#link {
+  margin-top: 5%;
+  margin-left: 45%;
+  animation: myMiri 1s infinite;
+}
+#link a {
+  color: orange;
+}
+
+@keyframes myMiri {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+#sectionFour {
+  margin-top: 6%;
+}
+#sectionFour .write {
+  text-align: center;
+}
+#sectionFour .write h6 {
+  background-color: #FDF4EC;
+  color: #9C5826;
+  margin-left: 45%;
+  margin-right: 45%;
+  border-radius: 20px;
+}
+#sectionFour .write h2 {
+  font-family: "Raleway";
+  font-weight: 600;
+}
+#sectionFour .write h2 span {
+  color: orange;
+}
+#sectionFour .boxes {
+  display: flex;
+  flex-wrap: wrap;
+}
+#sectionFour .box-img {
+  width: 25%;
+  padding: 20px;
+}
+#sectionFour .box-img img {
+  width: 100%;
+  border-radius: 5%;
+}
+
+#sectionFive {
+  margin-top: 10%;
+}
+#sectionFive .write3 {
+  text-align: center;
+}
+#sectionFive .write3 h6 {
+  color: #8D5826;
+  background-color: #FDF4EC;
+  margin-left: 44%;
+  margin-right: 44%;
+  margin-bottom: 3%;
+  padding-bottom: 4px;
+  padding-top: 4px;
+  border-radius: 20px;
+}
+#sectionFive .write3 h2 {
+  font-family: "Raleway";
+  font-weight: 600;
+}
+#sectionFive .write3 h2 span {
+  color: orange;
+}
+#sectionFive .boxes {
+  display: flex;
+  text-align: center;
+}
+#sectionFive .box {
+  border: 2px solid gray;
+}
+#sectionFive .box h6 {
+  color: orange;
+  margin-right: 50%;
+}
+#sectionFive .box p {
+  font-style: italic;
+  width: 60%;
+  margin-left: 19%;
+}
+#sectionFive .box img {
+  border-radius: 60px;
+  width: 10%;
+}
+
+#sectionSix {
+  margin-top: 5%;
+  background-image: url("/assets/image/Restaurant.jpeg");
+}
+#sectionSix .boxese {
+  display: flex;
+  width: 55%;
+  margin-left: 120px;
+  padding: 50px 10px 50px 10px;
+}
+#sectionSix .box {
+  background-color: #E8E7E7;
+  border: 2px solid gray;
+  border-radius: 20px;
+  padding: 10px 20px 10px 20px;
+}
+#sectionSix .box h2 {
+  color: orange;
+  font-family: "Raleway";
+  font-weight: 600;
+}
+#sectionSix .box input {
+  padding: 10px 20px 10px 20px;
+}
+#sectionSix .box textarea {
+  padding: 30px 150px 30px 150px;
+}
+#sectionSix .button {
+  background-color: orange;
+  text-align: center;
+  margin-top: 5%;
+  padding: 10px 10px 10px 10px;
+  border-radius: 10px;
+}
+#sectionSix .button a {
+  color: white;
+}
+#sectionSix .boxes {
+  color: white;
+  margin-left: 10%;
+  margin-top: 10%;
+}
+#sectionSix .boxes span {
+  color: orange;
+}
+#sectionSix .boxe {
+  width: 190%;
+}
+#sectionSix .boxe h2 {
+  font-family: "Raleway";
+  font-weight: 600;
+}
+#sectionSix .ico {
+  animation: myMiri 1s infinite;
+}
+#sectionSix .ico a {
+  color: orange;
+}
+
+@keyframes myMiri {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}/*# sourceMappingURL=style.css.map */
